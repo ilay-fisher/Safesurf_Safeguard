@@ -18,11 +18,11 @@
 </p>
 
 <p align="center">
-  <img src="assets/screenshots/ss-unmuted-article.webp" width="260" alt="An article with its images">
+  <img src="assets/screenshots/ss-unmuted-article.webp" width="260" alt="An article in SafeSurf with images allowed">
   &nbsp;&nbsp;
   <img src="assets/screenshots/ss-muted-article.webp" width="260" alt="The same article in SafeSurf, without images">
 </p>
-<p align="center"><sub>The same article with images, and in SafeSurf without them.</sub></p>
+<p align="center"><sub>The same article in SafeSurf: with images allowed, and with images blocked (the default).</sub></p>
 
 ---
 
@@ -42,7 +42,7 @@ A filtered browser is not worth much if another browser can be installed next to
 - **AI filter (optional, beta, Premium, off by default):** filters inappropriate content on the device. It can make mistakes: it may block harmless content or miss problematic content. It is an extra layer on top of the rules, not a guarantee.
 - **Rules:** block a whole site, a keyword, or a content or file type, down to a single file extension, on one site or on all of them.
 - **Delay:** tightening applies at once. Loosening waits for the delay you set in advance.
-- **Partner:** a parent, spouse, friend or rabbi you chose can approve a change that should not wait.
+- **Partner (Premium):** a parent, spouse, friend or rabbi you chose can approve a change that should not wait.
 
 <p align="center">
   <img src="assets/screenshots/ss-home.webp" width="220" alt="SafeSurf home page">
@@ -56,6 +56,8 @@ A filtered browser is not worth much if another browser can be installed next to
 </p>
 
 ## SafeGuard
+
+The free plan includes SafeGuard's basic Device Admin protections and DNS filter. The full device manager below is part of [Premium](https://safesurfsite.com/en/pricing).
 
 - Closes in-app browsers, only in the apps you choose.
 - Disables apps you select, blocks standalone browsers you choose, and monitors and blocks new installs.
@@ -83,7 +85,7 @@ Android only (8.0 or newer). There is no iOS version.
 
 ## Source code
 
-This repository is the public home of the project. The apps' full source is private. SafeSurf includes files covered by the Mozilla Public License 2.0, and their source is published with each release: see [SOURCE.md](SOURCE.md).
+This repository is the public home of the project. The apps' full source is private. SafeSurf includes files covered by the Mozilla Public License 2.0, and their source is published for releases from 0.9.28 onward: see [SOURCE.md](SOURCE.md).
 
 ---
 
